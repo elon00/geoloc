@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms geoloc_reentrancy_blocked
+#print axioms geoloc_underpaid_rejected
+#print axioms geoloc_zero_owner_rejected
+#print axioms geoloc_mint_preserves_cap
+#print axioms geoloc_mint_conserves_supply_diff
+end LeanVerify
